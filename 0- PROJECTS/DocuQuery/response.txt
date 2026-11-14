@@ -1,0 +1,14 @@
+(GenAI) PS E:\GenAI\PROJECTS\DocuQuery> python .\DocuQuery.py
+2
+E:\GenAI\PROJECTS\DocuQuery\DocuQuery.py:11: DeprecationWarning: `langchain-community` is being sunset and is no longer actively maintained. See https://github.com/langchain-ai/langchain-community/issues/674 for details and migration guidance toward standalone integration packages.
+  from langchain_community.document_loaders import PyPDFLoader, TextLoader
+loading hugging face embedding
+E:\GenAI\PROJECTS\DocuQuery\DocuQuery.py:22: LangChainDeprecationWarning: The class `HuggingFaceEmbeddings` was deprecated in LangChain 0.2.2 and will be removed in 1.0. An updated version of the class exists in the `langchain-huggingface package and should be used instead. To use it run `pip install -U `langchain-huggingface` and import as `from `langchain_huggingface import HuggingFaceEmbeddings``. 
+  embedding=HuggingFaceEmbeddings(
+Loading weights: 100%|██████████████████████████████████████████| 103/103 [00:00<00:00, 3037.88it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+loading and chunking document : sample_policy.txt
+indexing to chromadb
+asking what is the maximum token expiration permitted for cross-vpc microservices?
+
+response: The maximum token expiration allowed for cross‑VPC microservices is **15 minutes**【Company Security Policy Section 4.2】.

@@ -1,0 +1,61 @@
+(GenAI) PS E:\GenAI\PROJECTS\MCP> python .\mcp_client.py
+
+ User query: What is the weather like in bangalore?
+[11/04/26 14:03:40] INFO     HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"                                                          _client.py:1025
+calling tool : [weather_tool] with args : {'city': 'Bangalore'}
+[11/04/26 14:03:41] INFO     HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"                                                          _client.py:1025
+final agent answer :
+ The current weather in Bangalore is **27 °C** with a **light drizzle**.
+
+
+ User query: what is the square root of 54789?
+[11/04/26 14:03:42] INFO     HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"                                                          _client.py:1025
+calling tool : [math_tool] with args : {'expression': 'sqrt(54789)'}
+                    INFO     HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"                                                          _client.py:1025
+final agent answer :
+
+
+
+ User query: select * from employees
+[11/04/26 14:03:43] INFO     HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"                                                          _client.py:1025
+calling tool : [db_tool] with args : {'query': 'select * from employees'}
+                    INFO     HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"                                                          _client.py:1025
+final agent answer :
+ The query was executed successfully, but the **employees** table currently contains no records. If you’d like to add data, view a different table, or run another query, just let me know!
+
+
+ User query: Calculate the annual server cost if we run 12 nodes at $48 per month, plus a 15% maintenance fee.
+[11/04/26 14:03:46] INFO     HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"                                                          _client.py:1025
+calling tool : [math_tool] with args : {'expression': '(12 * 48 * 12) * 1.15'}
+[11/04/26 14:03:47] INFO     HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"                                                          _client.py:1025
+final agent answer :
+ **Annual server cost calculation**
+
+1. **Monthly cost for the nodes**
+   \(12 \text{ nodes} \times \$48/\text{node} = \$576\) per month
+
+2. **Annual cost before maintenance**
+   \(\$576 \times 12 \text{ months} = \$6{,}912\) per year
+
+3. **Add the 15 % maintenance fee**
+   \(\$6{,}912 \times 1.15 = \$7{,}948.80\)
+
+---
+
+**Total annual cost (including maintenance):** **\$7,948.80**.
+
+
+ User query: What is the current weather condition in Bengaluru?
+                    INFO     HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"                                                          _client.py:1025
+calling tool : [weather_tool] with args : {'city': 'Bengaluru'}
+[11/04/26 14:03:48] INFO     HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"                                                          _client.py:1025
+final agent answer :
+ The current weather in Bengaluru is **27 °C** with **light drizzle**.
+
+
+ User query: Run a database check: SELECT count(*) FROM candidate_assessments
+[11/04/26 14:03:49] INFO     HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"                                                          _client.py:1025
+calling tool : [db_tool] with args : {'query': 'SELECT count(*) FROM candidate_assessments'}
+                    INFO     HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"                                                          _client.py:1025
+final agent answer :
+ The query `SELECT count(*) FROM candidate_assessments` returned **no rows**, indicating that the `candidate_assessments` table is currently empty (i.e., it contains zero records).      
