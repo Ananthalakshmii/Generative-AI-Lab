@@ -32,11 +32,3 @@ chroma_rag_db/
 .idea/
 .DS_Store
 Thumbs.db
-
-# Files containing API keys
-15-HuggingFace-Langchain/Huggingfacewith Langchain/experiemnts.ipynb
-15-HuggingFace-Langchain/PDFQuery_LangChain.ipynb
-19-NvidiaNim/Nvidia-NIM-main/requirements.txt
-24-Langgraph+Astradb/Getting_Started_Langraph.ipynb
-24-Langgraph+Astradb/Langraph_With_Astradb.ipynb
-8-conversationqa-chatbot/chatbots.ipynb
