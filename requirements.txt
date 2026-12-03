@@ -22,3 +22,5 @@ pymupdf
 wikipedia
 fastapi
 langserve
+langchain-openai
+langchain-google-genai
